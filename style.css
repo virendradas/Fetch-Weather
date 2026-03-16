@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Segoe UI;
+}
+
+body {
+    height: 100vh;
+    background: #eef2f7;
+}
+
+.dflex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.dflexC {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* HEADER */
+
+header {
+    padding: 20px 60px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    justify-content: space-between !important;
+}
+
+.logo img {
+    width: 35px;
+    margin-left: 10px;
+}
+
+.searchBar {
+    /* border: 1px solid red; */
+    gap: 0;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.057);
+}
+
+.searchBar input {
+    padding: 10px;
+    width: 100%;
+    border: none;
+    font-size: 1.1rem;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    /* border-radius:5px; */
+    outline: none;
+    background-color: rgba(0, 0, 0, 0.057);
+}
+
+.searchBar button {
+    padding: 10px 15px;
+    border: none;
+    font-size: 1.1rem;
+    background: #0077ff;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    color: white;
+    outline: none;
+    /* border-radius:5px; */
+    cursor: pointer;
+}
+
+.searchBar button:hover {
+    background: #005edc;
+}
+
+/* MAIN */
+
+main {
+    height: 80vh;
+    gap: 5rem !important;
+    justify-content: center;
+}
+
+/* WEATHER CARD */
+
+.card {
+    background: white;
+    padding: 40px;
+    width: 40vw;
+    height: 40vh;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.card h2 {
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.card h1 {
+    font-size: 50px;
+    color: #0077ff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 18px;
+    color: #555;
+    margin: 5px 0;
+}
+
+.mC{
+    gap: 2rem;
+}
+.thnkY{
+    /* border: 1px solid red; */
+    padding: 0.8rem;
+    width: 40vw;
+    border-radius: 5px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src='https://kit.fontawesome.com/65fd5e1a9d.js'></script>
+</head>
+
+<body>
+
+    <header class="dflex">
+        <div class="logo dflex">
+            <h1>Weather App</h1>
+            <img src="https://cdn-icons-png.flaticon.com/512/869/869869.png">
+        </div>
+
+        <div class="searchBar dflex">
+            <input id="city" type="text" placeholder="Search city...">
+            <button onclick="getWeather()">Search</button>
+        </div>
+    </header>
+
+    <main class="dflex">
+        <div class="mC dflexC">
+            <div class="card dflexC">
+                <h2 id="cityName">City</h2>
+                <h1 id="temp">--°C</h1>
+                <p id="weather">Weather</p>
+                <p id="humidity"></p>
+                <p id="wind"></p>
+            </div>
+            <div class="thnkY dflex">
+                <h1>Thank you</h1>
+            </div>
+        </div>
+
+        <img src="https://cdn-icons-png.flaticon.com/512/869/869869.png">
+    </main>
+</body>
+<script src="script.js"></script>
+
+</html>
